@@ -10,8 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@fontsource/noto-sans": "^5.3.0",
-    "@fontsource/noto-sans-jp": "^5.3.1",
+    "@fontsource/noto-sans": "^5.3.1",
+    "@fontsource/noto-sans-jp": "^5.3.2",
     "@kimetron/core": "*",
     "@kimetron/dom": "*",
     "@kimetron/react": "*",
