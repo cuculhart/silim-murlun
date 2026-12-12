@@ -12,3 +12,12 @@
   おなじみのガイド」）。
 - GitHub Release のノート本文も同様（英語→日本語の順併記。
   詳細は `../howto-release-silim-murlun.md`）。
+
+## 検証手順
+
+- `kimetron/` は git サブモジュール（`@kimetron/core` 等の
+  workspace 依存の実体）。worktree・新規 clone では**先に
+  kimetron を配置してから `npm ci`** すること。先に `npm ci`
+  すると `@kimetron/*` がリンクされず tsc が `TS2307` で落ちる。
+- `npm run typecheck` — 型チェック
+- `npm run build` — 本番ビルド（typecheck 内包）
