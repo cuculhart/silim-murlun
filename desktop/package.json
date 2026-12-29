@@ -16,7 +16,7 @@
     "icons": "node scripts/make-icon.mjs"
   },
   "overrides": {
-    "tar": "^8.1.0"
+    "tar": "^8.2.3"
   },
   "devDependencies": {
     "@electron-forge/cli": "^8.0.1",
