@@ -16,7 +16,12 @@
     "icons": "node scripts/make-icon.mjs"
   },
   "overrides": {
-    "tar": "^8.2.3"
+    "tar": "^8.2.3",
+    "@electron/packager": {
+      "@electron/asar": {
+        "glob": "15.0.21"
+      }
+    }
   },
   "devDependencies": {
     "@electron-forge/cli": "^8.0.1",
